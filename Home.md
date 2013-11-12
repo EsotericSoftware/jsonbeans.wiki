@@ -1,1 +1,1 @@
-Welcome to the jsonbeans wiki!
+Please see the [main page](https://github.com/EsotericSoftware/jsonbeans) for documentation.
